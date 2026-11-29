@@ -1,0 +1,84 @@
+name: Release
+
+# Rilis: `npm version patch|minor|major` lalu `git push --follow-tags`.
+# Tag v* memicu: periksa versi -> lint, build, examples, cek luberan -> npm publish (provenance) -> GitHub Release.
+# Lihat docs/release.md.
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write   # membuat GitHub Release
+  id-token: write   # npm provenance / trusted publishing
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+
+      # trusted publishing npm butuh npm >= 11.5.1
+      - run: npm install -g npm@latest
+
+      - name: Versi tag, package.json, dan plugin.json harus sama
+        id: ver
+        run: |
+          V=$(node -p "require('./package.json').version")
+          if [ "${GITHUB_REF_TYPE}" = "tag" ] && [ "${GITHUB_REF_NAME}" != "v$V" ]; then
+            echo "x tag ${GITHUB_REF_NAME} tidak sama dengan package.json v$V"; exit 1
+          fi
+          node scripts/sync-version.js --check
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+
+      # headless Chrome (sudah terpasang di runner) butuh user namespace di Ubuntu 24.04
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
+      - name: Lint, build, examples
+        run: |
+          node bin/slideck.js lint --all
+          node build.js
+          node examples/build-all.js
+
+      # baseline piksel bergantung mesin (tidak di-commit), jadi di CI hanya cek luberan
+      - name: Cek luberan semua contoh
+        run: node check.js --examples --no-shot
+
+      - name: Sudah ada di npm?
+        id: npm
+        run: |
+          if npm view "slideck-html@${{ steps.ver.outputs.version }}" version >/dev/null 2>&1; then
+            echo "published=true" >> "$GITHUB_OUTPUT"
+            echo "versi ${{ steps.ver.outputs.version }} sudah ada di npm, publish dilewati"
+          else
+            echo "published=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish ke npm
+        if: steps.npm.outputs.published == 'false'
+        run: npm publish --provenance --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          T="v${{ steps.ver.outputs.version }}"
+          if gh release view "$T" >/dev/null 2>&1; then
+            echo "release $T sudah ada"
+          elif git rev-parse "$T" >/dev/null 2>&1; then
+            gh release create "$T" --title "$T" --generate-notes --verify-tag
+          else
+            echo "tag $T belum ada; release dibuat hanya dari push tag"
+          fi

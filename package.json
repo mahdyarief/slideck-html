@@ -59,6 +59,7 @@
     "lint": "node bin/slideck.js lint --all",
     "examples": "node examples/build-all.js && node check.js --examples",
     "lock": "node build.js --lock",
+    "version": "node scripts/sync-version.js && git add .claude-plugin/plugin.json",
     "prepublishOnly": "node bin/slideck.js lint --all && node build.js && node examples/build-all.js"
   }
 }
