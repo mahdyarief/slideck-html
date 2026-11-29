@@ -337,6 +337,8 @@ pre.mermaid{font-family:ui-monospace,Consolas,monospace;font-size:20px;color:var
 .logos>*{display:flex;align-items:center;justify-content:center;height:150px;padding:26px 30px;border:1px solid var(--line);border-radius:14px;background:var(--surface);font-family:var(--font-d);font-size:30px;font-weight:800;line-height:1.15;color:var(--mut);text-align:center;min-width:0}
 .logos img{display:block;max-width:100%;max-height:100%;object-fit:contain}
 .slide.dark .logos>*,.on-dark .logos>*{background:color-mix(in srgb,var(--on-navy) 8%,transparent);border-color:color-mix(in srgb,var(--on-navy) 20%,transparent);color:var(--on-navy-mut)}
+/* ==== JARAK BLOK: blok yang ditumpuk di placeholder (diagram, tabel, callout, kartu) diberi jarak; teks (p, ul, ol, judul), label .tag, tombol swap/tabs, dan blok yang sudah memberi margin-bottom sendiri tidak ikut ==== */
+.ph>.bul>:not(p,ul,ol,h2,h3,h4,.tag,.swap-ctl,.tab-list,[style*="margin-bottom"])+:not(p,ul,ol,h2,h3,h4,.source,.boxed){margin-top:24px}
 /* ==== FILL: blok mengisi sisa tinggi placeholder; kartu / baris merentang sama tinggi, isinya di tengah (slide-craft §2.4) ==== */
 .ph>.bul:has(>.fill){flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
 .ph>.bul:has(>.fill)>*{flex:0 0 auto}
