@@ -677,12 +677,15 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <div class="ph ph-body" data-ph="body"><div class="bul reveal d2"><ul>
 <li>Level 1 — poin utama dengan bullet aksen
   <ul><li>Level 2 — rincian, ukuran teks turun otomatis
-    <ul><li>Level 3 — catatan kecil</li></ul></li>
-  <li>Level 2 — rincian kedua</li></ul></li>
+    <ul><li>Level 3 — catatan kecil</li><li>Level 3 — detail tambahan kecil</li></ul></li>
+  <li>Level 2 — rincian kedua, tetap mudah dibaca</li>
+  <li>Level 2 — rincian ketiga untuk mengisi kolom</li></ul></li>
 <li>Placeholder mengikuti margin <b>.pad</b> milik tiap design</li>
 <li>Placeholder yang tidak diisi dibuang dari slide</li>
+<li>Tingkat ketiga cukup untuk struktur laporan biasa</li>
+<li>Empat baris ini memastikan contoh terlihat penuh</li>
 </ul>
-<ol><li>Daftar bernomor juga didukung</li><li>Nomor memakai warna aksen</li></ol></div></div>
+<ol><li>Daftar bernomor juga didukung</li><li>Nomor memakai warna aksen</li><li>Urutan langkah tetap terbaca jelas</li></ol></div></div>
 </div>
 
 <div class="foot"><span>slideck-html 2.0 | Demo fitur</span><span>2 / 11</span></div>
@@ -694,25 +697,25 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <div class="pad lay lay-two-content">
 <div class="ph ph-kicker" data-ph="kicker"><p class="kicker reveal">AUTOFIT</p></div>
 <div class="ph ph-title" data-ph="title"><h1 class="title reveal d1">Teks yang meluber dikecilkan otomatis</h1></div>
-<div class="ph ph-left" data-ph="left"><div class="bul reveal d2"><ul>
-<li>Kolom ini sengaja diisi terlalu banyak teks</li>
-<li>Tanpa autofit, baris terakhir akan keluar dari slide</li>
-<li>Runtime mencari skala terbesar yang masih muat</li>
-<li>Teks dan jarak ikut mengecil, lebar kolom tetap</li>
-<li>Batas bawah skala 0,55 — di bawah itu slide ditandai</li>
-<li>Matikan per slide dengan <b>fit="off"</b></li>
-<li>Hitung ulang saat tema diganti atau teks diedit</li>
-<li>Juga berlaku untuk slide lama berbasis template</li>
-<li>Laporan skala tersedia lewat <b>node check.js</b></li>
-<li>Baris kesepuluh untuk memastikan kolom ini penuh</li>
-<li>Baris kesebelas, masih terbaca</li>
-<li>Baris kedua belas membuat kolom ini meluber</li>
-<li>Baris ketiga belas — autofit kini aktif</li>
-<li>Baris keempat belas, teks mengecil sedikit</li>
+<div class="ph ph-left" data-ph="left"><div class="bul reveal d2"><ul class="fill">
+<li><b>Kiri: banyak poin</b></li>
+<li>Baris terakhir keluar slide</li>
+<li>Runtime cari skala muat terbesar</li>
+<li>Teks dan jarak ikut mengecil</li>
+<li>Lebar kolom tetap</li>
+<li>Batas bawah skala 0,55</li>
+<li>Matikan dengan <b>fit="off"</b></li>
+<li>Dihitung ulang saat tema diganti</li>
 </ul></div></div>
-<div class="ph ph-right" data-ph="right"><div class="bul reveal d3"><ul>
-<li>Kolom kanan muat, jadi tidak diubah</li>
-<li>Setiap placeholder dihitung sendiri-sendiri</li>
+<div class="ph ph-right" data-ph="right"><div class="bul reveal d3"><ul class="fill">
+<li><b>Kanan: secukupnya</b></li>
+<li>Tiap placeholder dihitung sendiri</li>
+<li>Kolom muat tidak diubah</li>
+<li>Ukuran teks kanan utuh</li>
+<li>Jarak antar-poin tetap</li>
+<li>Tidak ada dikecilkan di sini</li>
+<li>Autofit hanya bila meluber</li>
+<li>Bandingkan ukuran dengan kiri</li>
 </ul></div></div>
 </div>
 
@@ -785,9 +788,9 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <!-- 08-flow.html -->
 <section aria-roledescription="slide" aria-label="Slide 8 dari 11" class="slide" data-layout="title-content">
 <div class="pad lay lay-title-content">
-<div class="ph ph-kicker" data-ph="kicker"><p class="kicker reveal">MERMAID · FLOWCHART LR</p></div>
+<div class="ph ph-kicker" data-ph="kicker"><p class="kicker reveal">MERMAID · FLOWCHART</p></div>
 <div class="ph ph-title" data-ph="title"><h1 class="title reveal d1">Alur persetujuan laporan</h1></div>
-<div class="ph ph-body" data-ph="body"><div class="bul reveal d2"><svg class="flow" data-flow="LR" viewBox="-6 -79.81 2157 232.32" style="width:1720px;height:185.25px" role="img" aria-label="Diagram alur: Mulai, Unggah data mingguan, Lolos validasi?, Rekap otomatis, Perbaiki sumber, Arsip, Review kepala unit, Terbit" xmlns="http://www.w3.org/2000/svg"><path class="fl-e fl-solid" d="M142 87.38L261.5 87.38"/><path class="fl-h" d="M275 87.38L260 79.88L260 94.88Z"/><path class="fl-e fl-solid" d="M598 87.38C657.75 87.38 657.75 43.58 717.5 43.58"/><path class="fl-h" d="M731 43.58L716 36.08L716 51.08Z"/><path class="fl-e fl-solid" d="M1070 43.58C1132.75 43.58 1132.75 17.51 1195.5 17.51"/><path class="fl-h" d="M1209 17.51L1194 10.01L1194 25.01Z"/><path class="fl-e fl-solid" d="M1070 43.58C1129.75 43.58 1129.75 113.51 1189.5 113.51"/><path class="fl-h" d="M1203 113.51L1188 106.01L1188 121.01Z"/><path class="fl-e fl-solid" d="M611.5 87.38C671.25 87.38 671.25 130.08 731 130.08L1070 130.08C1136.5 130.08 1136.5 113.51 1203 113.51"/><path class="fl-h" d="M598 87.38L613 79.88L613 94.88Z"/><path class="fl-e fl-solid" d="M1446 17.51C1550 17.51 1550 -27.81 1654 -27.81"/><path class="fl-h" d="M1667.5 -27.81L1652.5 -35.31L1652.5 -20.31Z"/><path class="fl-e fl-solid" d="M1446 17.51C1508.75 17.51 1508.75 81.19 1571.5 81.19"/><path class="fl-h" d="M1585 81.19L1570 73.69L1570 88.69Z"/><path class="fl-e fl-solid" d="M1866 81.19C1925.75 81.19 1925.75 80.33 1985.5 80.33"/><path class="fl-h" d="M1999 80.33L1984 72.83L1984 87.83Z"/><path class="fl-e fl-dotted" d="M1459.5 17.51C1522.25 17.51 1522.25 81.19 1585 81.19"/><path class="fl-h" d="M1446 17.51L1461 10.01L1461 25.01Z"/><g class="fl-n fl-stadium"><rect class="fl-s" x="0" y="54.38" width="142" height="66" rx="33"/><text class="fl-t" text-anchor="middle"><tspan x="71" y="87.38" dominant-baseline="central">Mulai</tspan></text></g><g class="fl-n fl-rect"><rect class="fl-s" x="275" y="54.38" width="323" height="66" rx="10"/><text class="fl-t" text-anchor="middle"><tspan x="436.5" y="87.38" dominant-baseline="central">Unggah data mingguan</tspan></text></g><g class="fl-n fl-diamond"><path class="fl-s" d="M900.5 -12.92L1070 43.58L900.5 100.08L731 43.58Z"/><text class="fl-t" text-anchor="middle"><tspan x="900.5" y="43.58" dominant-baseline="central">Lolos validasi?</tspan></text></g><g class="fl-n fl-rect"><rect class="fl-s" x="1209" y="-15.49" width="237" height="66" rx="10"/><text class="fl-t" text-anchor="middle"><tspan x="1327.5" y="17.51" dominant-baseline="central">Rekap otomatis</tspan></text></g><g class="fl-n fl-rect"><rect class="fl-s" x="1203" y="80.51" width="249" height="66" rx="10"/><text class="fl-t" text-anchor="middle"><tspan x="1327.5" y="113.51" dominant-baseline="central">Perbaiki sumber</tspan></text></g><g class="fl-n fl-cylinder"><path class="fl-s" d="M1667.5 -60.81A58 13 0 0 1 1783.5 -60.81V5.19A58 13 0 0 1 1667.5 5.19Z"/><path class="fl-i" d="M1667.5 -60.81A58 13 0 0 0 1783.5 -60.81"/><text class="fl-t" text-anchor="middle"><tspan x="1725.5" y="-19.81" dominant-baseline="central">Arsip</tspan></text></g><g class="fl-n fl-rect"><rect class="fl-s" x="1585" y="48.19" width="281" height="66" rx="10"/><text class="fl-t" text-anchor="middle"><tspan x="1725.5" y="81.19" dominant-baseline="central">Review kepala unit</tspan></text></g><g class="fl-n fl-stadium"><rect class="fl-s" x="1999" y="47.33" width="146" height="66" rx="33"/><text class="fl-t" text-anchor="middle"><tspan x="2072" y="80.33" dominant-baseline="central">Terbit</tspan></text></g><rect class="fl-lb" x="1111.99" y="13.55" width="41.52" height="34" rx="6"/><text class="fl-lt" text-anchor="middle"><tspan x="1132.75" y="30.55" dominant-baseline="central">ya</tspan></text><rect class="fl-lb" x="1096.81" y="61.55" width="65.88" height="34" rx="6"/><text class="fl-lt" text-anchor="middle"><tspan x="1129.75" y="78.55" dominant-baseline="central">tidak</tspan></text><rect class="fl-lb" x="1874.75" y="63.76" width="102" height="34" rx="6"/><text class="fl-lt" text-anchor="middle"><tspan x="1925.75" y="80.76" dominant-baseline="central">disetujui</tspan></text><rect class="fl-lb" x="1485.32" y="32.35" width="73.86" height="34" rx="6"/><text class="fl-lt" text-anchor="middle"><tspan x="1522.25" y="49.35" dominant-baseline="central">revisi</tspan></text></svg></div></div>
+<div class="ph ph-body" data-ph="body"><div class="bul reveal d2"><svg class="flow" data-flow="TD" viewBox="-127.43 -6 580.26 981" style="width:496.86px;height:840px" role="img" aria-label="Diagram alur: Mulai, Unggah data mingguan, Lolos validasi?, Rekap otomatis, Perbaiki sumber, Arsip, Review kepala unit, Terbit" xmlns="http://www.w3.org/2000/svg"><path class="fl-e fl-solid" d="M249.48 66L249.48 152.5"/><path class="fl-h" d="M249.48 166L241.98 151L256.98 151Z"/><path class="fl-e fl-solid" d="M249.48 232C249.48 275.25 139.25 275.25 139.25 318.5"/><path class="fl-h" d="M139.25 332L131.75 317L146.75 317Z"/><path class="fl-e fl-solid" d="M139.25 445C139.25 488.25 35.33 488.25 35.33 531.5"/><path class="fl-h" d="M35.33 545L27.83 530L42.83 530Z"/><path class="fl-e fl-solid" d="M139.25 445C139.25 488.25 322.33 488.25 322.33 531.5"/><path class="fl-h" d="M322.33 545L314.83 530L329.83 530Z"/><path class="fl-e fl-solid" d="M249.48 245.5C249.48 288.75 352.75 288.75 352.75 332L352.75 445C352.75 495 322.33 495 322.33 545"/><path class="fl-h" d="M249.48 232L241.98 247L256.98 247Z"/><path class="fl-e fl-solid" d="M35.33 611C35.33 654.25 -63.43 654.25 -63.43 697.5"/><path class="fl-h" d="M-63.43 711L-70.93 696L-55.93 696Z"/><path class="fl-e fl-solid" d="M35.33 611C35.33 660.75 179.07 660.75 179.07 710.5"/><path class="fl-h" d="M179.07 724L171.57 709L186.57 709Z"/><path class="fl-e fl-solid" d="M179.07 790C179.07 839.75 177.97 839.75 177.97 889.5"/><path class="fl-h" d="M177.97 903L170.47 888L185.47 888Z"/><path class="fl-e fl-dotted" d="M35.33 624.5C35.33 674.25 179.07 674.25 179.07 724"/><path class="fl-h" d="M35.33 611L27.83 626L42.83 626Z"/><g class="fl-n fl-stadium"><rect class="fl-s" x="178.48" y="0" width="142" height="66" rx="33"/><text class="fl-t" text-anchor="middle"><tspan x="249.48" y="33" dominant-baseline="central">Mulai</tspan></text></g><g class="fl-n fl-rect"><rect class="fl-s" x="87.98" y="166" width="323" height="66" rx="10"/><text class="fl-t" text-anchor="middle"><tspan x="249.48" y="199" dominant-baseline="central">Unggah data mingguan</tspan></text></g><g class="fl-n fl-diamond"><path class="fl-s" d="M139.25 332L308.75 388.5L139.25 445L-30.25 388.5Z"/><text class="fl-t" text-anchor="middle"><tspan x="139.25" y="388.5" dominant-baseline="central">Lolos validasi?</tspan></text></g><g class="fl-n fl-rect"><rect class="fl-s" x="-83.17" y="545" width="237" height="66" rx="10"/><text class="fl-t" text-anchor="middle"><tspan x="35.33" y="578" dominant-baseline="central">Rekap otomatis</tspan></text></g><g class="fl-n fl-rect"><rect class="fl-s" x="197.83" y="545" width="249" height="66" rx="10"/><text class="fl-t" text-anchor="middle"><tspan x="322.33" y="578" dominant-baseline="central">Perbaiki sumber</tspan></text></g><g class="fl-n fl-cylinder"><path class="fl-s" d="M-121.43 724A58 13 0 0 1 -5.43 724V790A58 13 0 0 1 -121.43 790Z"/><path class="fl-i" d="M-121.43 724A58 13 0 0 0 -5.43 724"/><text class="fl-t" text-anchor="middle"><tspan x="-63.43" y="765" dominant-baseline="central">Arsip</tspan></text></g><g class="fl-n fl-rect"><rect class="fl-s" x="38.57" y="724" width="281" height="66" rx="10"/><text class="fl-t" text-anchor="middle"><tspan x="179.07" y="757" dominant-baseline="central">Review kepala unit</tspan></text></g><g class="fl-n fl-stadium"><rect class="fl-s" x="104.97" y="903" width="146" height="66" rx="33"/><text class="fl-t" text-anchor="middle"><tspan x="177.97" y="936" dominant-baseline="central">Terbit</tspan></text></g><rect class="fl-lb" x="66.53" y="471.25" width="41.52" height="34" rx="6"/><text class="fl-lt" text-anchor="middle"><tspan x="87.29" y="488.25" dominant-baseline="central">ya</tspan></text><rect class="fl-lb" x="197.85" y="471.25" width="65.88" height="34" rx="6"/><text class="fl-lt" text-anchor="middle"><tspan x="230.79" y="488.25" dominant-baseline="central">tidak</tspan></text><rect class="fl-lb" x="127.52" y="822.75" width="102" height="34" rx="6"/><text class="fl-lt" text-anchor="middle"><tspan x="178.52" y="839.75" dominant-baseline="central">disetujui</tspan></text><rect class="fl-lb" x="70.27" y="657.25" width="73.86" height="34" rx="6"/><text class="fl-lt" text-anchor="middle"><tspan x="107.2" y="674.25" dominant-baseline="central">revisi</tspan></text></svg><p class="source">Diagram digambar saat build; warna mengikuti tema yang aktif.</p></div></div>
 </div>
 
 <div class="foot"><span>slideck-html 2.0 | Demo fitur</span><span>8 / 11</span></div>
@@ -813,8 +816,8 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <div class="ph ph-title" data-ph="title"><h1 class="title reveal d1">Sebelum dan sesudah</h1></div>
 <div class="ph ph-left-head" data-ph="left-head"><h3 class="ph-head reveal d2">Versi 1.4</h3></div>
 <div class="ph ph-right-head" data-ph="right-head"><h3 class="ph-head reveal d2">Versi 2.0</h3></div>
-<div class="ph ph-left" data-ph="left"><div class="bul reveal d2"><ul><li>12 template alur bebas</li><li>Luberan teks dicek manual</li><li>Tanpa chart dan diagram</li></ul></div></div>
-<div class="ph ph-right" data-ph="right"><div class="bul reveal d3"><ul><li>9 layout ber-placeholder + 12 template lama</li><li>Autofit per placeholder</li><li>Chart, shape, connector, flowchart</li><li>Impor dan ekspor .pptx</li></ul></div></div>
+<div class="ph ph-left" data-ph="left"><div class="bul reveal d2"><ul class="fill"><li><b>12 template alur bebas</b> — dirakit manual</li><li><b>Luberan dicek manual</b> — mudah terlewat</li><li><b>Tanpa chart diagram</b> — data hanya teks</li><li><b>Impor PPTX belum ada</b> — migrasi manual</li><li><b>Font bergantung mesin</b> — berubah antar-komputer</li><li><b>Sulit di ponsel</b> — teks keluar layar</li></ul></div></div>
+<div class="ph ph-right" data-ph="right"><div class="bul reveal d3"><ul class="fill"><li><b>9 layout + 12 template</b> — placeholder jelas</li><li><b>Autofit per placeholder</b> — meluber dikecilkan</li><li><b>Chart, shape, connector, flowchart</b> — tergambar saat build</li><li><b>Impor ekspor .pptx</b> — aman ke PowerPoint</li><li><b>Font di file hasil</b> — sama semua mesin</li><li><b>Slide tetap penuh</b> — stage diskalakan utuh</li></ul></div></div>
 </div>
 
 <div class="foot"><span>slideck-html 2.0 | Demo fitur</span><span>10 / 11</span></div>

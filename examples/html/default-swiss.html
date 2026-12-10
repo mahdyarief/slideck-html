@@ -669,16 +669,17 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <div class="pad lay lay-title-content">
 <div class="ph ph-kicker" data-ph="kicker"><p class="kicker reveal">RINGKASAN</p></div>
 <div class="ph ph-title" data-ph="title"><h1 class="title reveal d1">Tiga angka yang paling penting</h1></div>
-<div class="ph ph-body" data-ph="body"><div class="bul reveal d2"><div class="grid3">
-<div class="card"><div class="kpi-num">1.204</div><div class="kpi-lab">Metrik pertama</div><p class="small">Naik dari kuartal lalu</p></div>
-<div class="card is-key"><div class="kpi-num">86%</div><div class="kpi-lab">Metrik kedua</div><p class="small">Angka yang paling menentukan</p></div>
-<div class="card"><div class="kpi-num">3 / 5</div><div class="kpi-lab">Metrik ketiga</div><p class="small">Masih perlu dikejar</p></div>
+<div class="ph ph-body" data-ph="body"><div class="bul reveal d2"><div class="grid3 fill">
+<div class="card"><div class="kpi-num">1.204</div><div class="kpi-lab">Pengguna aktif · Kuartal ini</div><p class="small">Naik 12% dari kuartal lalu, tertinggi sejak Januari.</p><p class="small">Dua kota penyumbang terbesar: Jakarta dan Surabaya.</p></div>
+<div class="card is-key"><div class="kpi-num">86%</div><div class="kpi-lab">Tiket selesai tepat waktu</div><p class="small">Angka penentu untuk perpanjangan kontrak.</p><p class="small">Target kontrak 80%; sisa 14% menunggu data vendor.</p></div>
+<div class="card"><div class="kpi-num">3 / 5</div><div class="kpi-lab">Wilayah mencapai target</div><p class="small">Dua wilayah masih perlu dikejar.</p><p class="small">Rencana kejar: tambah satu tim lapangan per wilayah.</p></div>
 </div></div></div>
-<div class="ph ph-takeaway" data-ph="takeaway"><div class="takeaway reveal d3"><b>Kesimpulan:</b> satu kalimat yang merangkum ketiga angka di atas.</div></div>
+<div class="ph ph-takeaway" data-ph="takeaway"><div class="takeaway reveal d3"><b>Kesimpulan:</b> dua metrik sudah di atas target; satu wilayah tertinggal dan butuh tim tambahan.</div></div>
 </div>
 
 <div class="foot"><span>Contoh Deck | 18 SEP 2026</span><span>2 / 12</span></div>
 </section>
+
 
 <!-- 03-compare.html -->
 <section aria-roledescription="slide" aria-label="Slide 3 dari 12" class="slide" data-layout="comparison">
@@ -687,13 +688,14 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <div class="ph ph-title" data-ph="title"><h1 class="title reveal d1">Dua pilihan, satu rekomendasi</h1></div>
 <div class="ph ph-left-head" data-ph="left-head"><h3 class="ph-head reveal d2">Pilihan A</h3></div>
 <div class="ph ph-right-head" data-ph="right-head"><h3 class="ph-head reveal d2">Pilihan B</h3></div>
-<div class="ph ph-left" data-ph="left"><div class="bul reveal d2"><ul><li>Kelebihan pertama pilihan ini</li><li>Kelebihan kedua yang relevan</li><li>Kekurangan yang perlu dicatat</li></ul></div></div>
-<div class="ph ph-right" data-ph="right"><div class="bul reveal d3"><ul><li>Kelebihan pertama pilihan ini</li><li>Biaya lebih rendah di awal</li><li>Risiko yang perlu dimitigasi</li></ul></div></div>
-<div class="ph ph-takeaway" data-ph="takeaway"><div class="takeaway reveal d3"><b>Kesimpulan:</b> pilihan B lebih cocok untuk kebutuhan saat ini.</div></div>
+<div class="ph ph-left" data-ph="left"><div class="bul reveal d2"><ul class="fill"><li><b>Pasang 2 minggu</b> — tanpa ubah sistem lama</li><li><b>Biaya awal rendah</b> — Rp 40 jt per lokasi</li><li><b>Tim internal cukup</b> — satu teknisi per cabang</li><li>Laporan terbatas, ekspor manual</li><li>Fitur baru menunggu rilis vendor</li><li>Garansi 12 bulan, respons 2 hari</li></ul></div></div>
+<div class="ph ph-right" data-ph="right"><div class="bul reveal d3"><ul class="fill"><li><b>Pasang 6 minggu</b> — perlu migrasi data</li><li><b>Biaya dua kali lipat</b> — Rp 85 jt per lokasi</li><li><b>Siap pakai</b> — laporan otomatis</li><li>Hemat 9 jam per minggu</li><li>Tim perlu latihan dua sesi</li><li>Garansi 24 bulan, respons 1 hari</li></ul></div></div>
+<div class="ph ph-takeaway" data-ph="takeaway"><div class="takeaway reveal d3"><b>Kesimpulan:</b> pilihan B lebih cocok — biaya kembali dalam 7 bulan dari hemat waktu tim.</div></div>
 </div>
 
 <div class="foot"><span>Contoh Deck | 18 SEP 2026</span><span>3 / 12</span></div>
 </section>
+
 
 <!-- 04-table.html -->
 <section aria-roledescription="slide" aria-label="Slide 4 dari 12" class="slide" data-layout="title-content">
@@ -706,6 +708,9 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <tr><td>Item kedua</td><td>Selesai</td><td>Tim B</td><td class="n">860</td></tr>
 <tr><td>Item ketiga</td><td>Berjalan</td><td>Tim A</td><td class="n">42%</td></tr>
 <tr><td>Item keempat</td><td>Menunggu</td><td>Tim C</td><td class="n">—</td></tr>
+<tr><td>Item kelima</td><td>Selesai</td><td>Tim B</td><td class="n">317</td></tr>
+<tr><td>Item keenam</td><td>Berjalan</td><td>Tim C</td><td class="n">68%</td></tr>
+<tr><td>Item ketujuh</td><td>Menunggu</td><td>Tim A</td><td class="n">—</td></tr>
 </table>
 <p class="source">Sumber: catatan sumber angka dan tanggal pengambilan data.</p></div></div>
 </div>
@@ -713,21 +718,23 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <div class="foot"><span>Contoh Deck | 18 SEP 2026</span><span>4 / 12</span></div>
 </section>
 
+
 <!-- 05-trend.html -->
 <section aria-roledescription="slide" aria-label="Slide 5 dari 12" class="slide" data-layout="two-content">
 <div class="pad lay lay-two-content">
 <div class="ph ph-kicker" data-ph="kicker"><p class="kicker reveal">TREN</p></div>
 <div class="ph ph-title" data-ph="title"><h1 class="title reveal d1">Pertumbuhan stabil selama empat kuartal</h1></div>
-<div class="ph ph-left" data-ph="left"><div class="bul reveal d2"><div class="rows">
-<div><span class="idx">01</span><h3>Kuartal terbaik</h3><p class="small">Kuartal keempat mencatat angka tertinggi.</p></div>
-<div><span class="idx">02</span><h3>Penggerak utama</h3><p class="small">Dua faktor yang menjelaskan kenaikan.</p></div>
-<div><span class="idx">03</span><h3>Yang perlu diwaspadai</h3><p class="small">Satu risiko untuk kuartal depan.</p></div>
+<div class="ph ph-left" data-ph="left"><div class="bul reveal d2"><div class="rows fill">
+<div><span class="idx">01</span><h3>Kuartal terbaik</h3><p class="small">Kuartal keempat mencatat angka tertinggi: 71, naik 69% dari K1.</p><p class="small">Kenaikan terbesar terjadi antara K3 dan K4.</p></div>
+<div><span class="idx">02</span><h3>Penggerak utama</h3><p class="small">Dua faktor menjelaskan kenaikan: pelanggan baru dan retensi.</p><p class="small">Pelanggan baru menyumbang 60% dari tambahan.</p></div>
+<div><span class="idx">03</span><h3>Yang perlu diwaspadai</h3><p class="small">Satu risiko untuk kuartal depan: churn naik di segmen kecil.</p><p class="small">Target: tahan churn di bawah 3% per bulan.</p></div>
 </div></div></div>
-<div class="ph ph-right" data-ph="right"><div class="bul reveal d3"><svg class="chart chart-bar" data-chart="bar" viewBox="0 0 1100 520" style="width:1100px;height:520px" role="img" aria-label="Grafik bar. Pendapatan: K1 42, K2 51, K3 58, K4 71" xmlns="http://www.w3.org/2000/svg"><line class="grid" x1="43.2" y1="476" x2="1090" y2="476"/><text class="tk" x="31.2" y="476" text-anchor="end" dominant-baseline="central">0</text><line class="grid" x1="43.2" y1="365" x2="1090" y2="365"/><text class="tk" x="31.2" y="365" text-anchor="end" dominant-baseline="central">20</text><line class="grid" x1="43.2" y1="254" x2="1090" y2="254"/><text class="tk" x="31.2" y="254" text-anchor="end" dominant-baseline="central">40</text><line class="grid" x1="43.2" y1="143" x2="1090" y2="143"/><text class="tk" x="31.2" y="143" text-anchor="end" dominant-baseline="central">60</text><line class="grid" x1="43.2" y1="32" x2="1090" y2="32"/><text class="tk" x="31.2" y="32" text-anchor="end" dominant-baseline="central">80</text><text class="lg" x="174.05" y="510" text-anchor="middle">K1</text><text class="lg" x="435.75" y="510" text-anchor="middle">K2</text><text class="lg" x="697.45" y="510" text-anchor="middle">K3</text><text class="lg" x="959.15" y="510" text-anchor="middle">K4</text><rect class="s1 bar" x="99.05" y="242.9" width="150" height="233.1" rx="8"/><text class="vl" x="174.05" y="232.9" text-anchor="middle">42</text><rect class="s1 bar" x="360.75" y="192.95" width="150" height="283.05" rx="8"/><text class="vl" x="435.75" y="182.95" text-anchor="middle">51</text><rect class="s1 bar" x="622.45" y="154.1" width="150" height="321.9" rx="8"/><text class="vl" x="697.45" y="144.1" text-anchor="middle">58</text><rect class="s1 bar" x="884.15" y="81.95" width="150" height="394.05" rx="8"/><text class="vl" x="959.15" y="71.95" text-anchor="middle">71</text><line class="axis" x1="43.2" y1="476" x2="1090" y2="476"/></svg></div></div>
+<div class="ph ph-right" data-ph="right"><div class="bul reveal d3"><svg class="chart chart-bar" data-chart="bar" viewBox="0 0 820 500" style="width:820px;height:500px" role="img" aria-label="Grafik bar. Pendapatan: K1 42, K2 51, K3 58, K4 71" xmlns="http://www.w3.org/2000/svg"><line class="grid" x1="43.2" y1="456" x2="810" y2="456"/><text class="tk" x="31.2" y="456" text-anchor="end" dominant-baseline="central">0</text><line class="grid" x1="43.2" y1="350" x2="810" y2="350"/><text class="tk" x="31.2" y="350" text-anchor="end" dominant-baseline="central">20</text><line class="grid" x1="43.2" y1="244" x2="810" y2="244"/><text class="tk" x="31.2" y="244" text-anchor="end" dominant-baseline="central">40</text><line class="grid" x1="43.2" y1="138" x2="810" y2="138"/><text class="tk" x="31.2" y="138" text-anchor="end" dominant-baseline="central">60</text><line class="grid" x1="43.2" y1="32" x2="810" y2="32"/><text class="tk" x="31.2" y="32" text-anchor="end" dominant-baseline="central">80</text><text class="lg" x="139.05" y="490" text-anchor="middle">K1</text><text class="lg" x="330.75" y="490" text-anchor="middle">K2</text><text class="lg" x="522.45" y="490" text-anchor="middle">K3</text><text class="lg" x="714.15" y="490" text-anchor="middle">K4</text><rect class="s1 bar" x="70.04" y="233.4" width="138.02" height="222.6" rx="8"/><text class="vl" x="139.05" y="223.4" text-anchor="middle">42</text><rect class="s1 bar" x="261.74" y="185.7" width="138.02" height="270.3" rx="8"/><text class="vl" x="330.75" y="175.7" text-anchor="middle">51</text><rect class="s1 bar" x="453.44" y="148.6" width="138.02" height="307.4" rx="8"/><text class="vl" x="522.45" y="138.6" text-anchor="middle">58</text><rect class="s1 bar" x="645.14" y="79.7" width="138.02" height="376.3" rx="8"/><text class="vl" x="714.15" y="69.7" text-anchor="middle">71</text><line class="axis" x1="43.2" y1="456" x2="810" y2="456"/></svg><p class="source">Pendapatan per kuartal, juta rupiah. Sumber: laporan keuangan.</p></div></div>
 </div>
 
 <div class="foot"><span>Contoh Deck | 18 SEP 2026</span><span>5 / 12</span></div>
 </section>
+
 
 <!-- 06-section.html -->
 <section aria-roledescription="slide" aria-label="Slide 6 dari 12" class="slide" data-layout="section">
@@ -745,12 +752,12 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <div class="pad lay lay-title-content">
 <div class="ph ph-kicker" data-ph="kicker"><p class="kicker reveal">ANGKA KUNCI</p></div>
 <div class="ph ph-title" data-ph="title"><h1 class="title reveal d1">Satu angka yang paling menentukan</h1></div>
-<div class="ph ph-body" data-ph="body"><div class="bul reveal d2"><div class="hero">
-<div><span class="stat-big">86%</span><h3>pekerjaan sudah selesai</h3><p class="small">Satu kalimat yang menjelaskan kenapa angka ini penting.</p></div>
-<div class="card"><div class="rows">
-<div><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></span><h3>Selesai tepat waktu</h3><p class="small">Tahap satu dan dua.</p></div>
-<div><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><h3>Sedang berjalan</h3><p class="small">Tahap tiga, target bulan depan.</p></div>
-<div><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5L22 20.5H2Z"/><path d="M12 10v4.5M12 17.5v.01"/></svg></span><h3>Butuh keputusan</h3><p class="small">Satu hal yang menunggu persetujuan.</p></div>
+<div class="ph ph-body" data-ph="body"><div class="bul reveal d2"><div class="hero fill">
+<div><span class="stat-big">86%</span><h3>pekerjaan sudah selesai</h3><p class="small">Satu kalimat yang menjelaskan kenapa angka ini penting.</p><p class="small">Sisa 14% adalah integrasi terakhir yang menunggu data vendor.</p><p class="small">Batas kontrak: selesai penuh sebelum akhir bulan depan.</p></div>
+<div class="card"><div class="rows fill">
+<div><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></span><h3>Selesai tepat waktu</h3><p class="small">Tahap satu dan dua selesai sesuai jadwal, tanpa lembur.</p></div>
+<div><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><h3>Sedang berjalan</h3><p class="small">Tahap tiga, target selesai bulan depan.</p></div>
+<div><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5L22 20.5H2Z"/><path d="M12 10v4.5M12 17.5v.01"/></svg></span><h3>Butuh keputusan</h3><p class="small">Satu hal menunggu persetujuan sebelum tahap empat mulai.</p></div>
 </div></div>
 </div></div></div>
 </div>
@@ -758,38 +765,43 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <div class="foot"><span>Contoh Deck | 18 SEP 2026</span><span>7 / 12</span></div>
 </section>
 
+
 <!-- 08-aside.html -->
 <section aria-roledescription="slide" aria-label="Slide 8 dari 12" class="slide" data-layout="content-aside">
 <div class="pad lay lay-content-aside">
 <div class="ph ph-kicker" data-ph="kicker"><p class="kicker reveal">PENDEKATAN</p></div>
 <div class="ph ph-title" data-ph="title"><h1 class="title reveal d1">Tiga langkah, satu prinsip</h1></div>
-<div class="ph ph-body" data-ph="body"><div class="bul reveal d2"><div class="rows">
-<div><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></span><h3>Pahami masalahnya</h3><p class="small">Kumpulkan data dan dengar pengguna lebih dulu.</p></div>
-<div class="is-key"><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3Z"/></svg></span><h3>Pilih satu solusi</h3><p class="small">Bandingkan opsi, lalu putuskan dengan jelas.</p></div>
-<div><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><h3>Jalankan bertahap</h3><p class="small">Mulai kecil, ukur, lalu perluas.</p></div>
+<div class="ph ph-body" data-ph="body"><div class="bul reveal d2"><div class="rows fill">
+<div><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></span><h3>Pahami masalahnya</h3><p class="small">Kumpulkan data dan dengar pengguna lebih dulu.</p><p class="small">Wawancara 8 pengguna, 2 hari, sebelum solusi dipilih.</p></div>
+<div class="is-key"><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3Z"/></svg></span><h3>Pilih satu solusi</h3><p class="small">Bandingkan opsi, lalu putuskan dengan jelas.</p><p class="small">Satu solusi per masalah; yang lain dicatat untuk nanti.</p></div>
+<div><span class="ico-badge" style="width:88px;height:88px"><svg class="ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><h3>Jalankan bertahap</h3><p class="small">Mulai kecil, ukur, lalu perluas.</p><p class="small">Uji di satu wilayah dulu selama dua minggu.</p></div>
 </div></div></div>
-<div class="ph ph-aside" data-ph="aside"><div class="card is-key reveal d3"><svg class="ico" viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><h3>Prinsipnya</h3><p>Satu keputusan per minggu, ditulis dan dibagikan ke seluruh tim.</p></div></div>
+<div class="ph ph-aside" data-ph="aside"><div class="card is-key reveal d3"><svg class="ico" viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><h3>Prinsipnya</h3><p>Satu keputusan per minggu, ditulis dan dibagikan ke seluruh tim.</p><p class="small">Keputusan dicatat di satu halaman, dibaca sebelum rapat Senin.</p></div></div>
 </div>
 
 <div class="foot"><span>Contoh Deck | 18 SEP 2026</span><span>8 / 12</span></div>
 </section>
+
 
 <!-- 09-priorities.html -->
 <section aria-roledescription="slide" aria-label="Slide 9 dari 12" class="slide" data-layout="two-content">
 <div class="pad lay lay-two-content">
 <div class="ph ph-kicker" data-ph="kicker"><p class="kicker reveal">PRIORITAS</p></div>
 <div class="ph ph-title" data-ph="title"><h1 class="title reveal d1">Mulai dari yang cepat dan berdampak</h1></div>
-<div class="ph ph-left" data-ph="left"><div class="bul reveal d2"><svg class="dg dg-matrix" data-diagram="matrix" viewBox="0 0 860 560" style="width:860px;height:560px" role="img" aria-label="Diagram matrix: Taruhan besar — dampak tinggi, usaha tinggi; Menang cepat — dampak tinggi, usaha rendah; Pengisi — dampak rendah, usaha rendah; Hindari — dampak rendah, usaha tinggi" xmlns="http://www.w3.org/2000/svg"><rect class="q" x="72" y="0" width="387" height="241" rx="14"/><text class="tt" x="106" y="46" text-anchor="start" dominant-baseline="central">Taruhan besar</text><text class="td" x="106" y="82" text-anchor="start" dominant-baseline="central">dampak tinggi, usaha tinggi</text><rect class="k" x="473" y="0" width="387" height="241" rx="14"/><text class="tt on" x="507" y="46" text-anchor="start" dominant-baseline="central">Menang cepat</text><text class="td on" x="507" y="82" text-anchor="start" dominant-baseline="central">dampak tinggi, usaha rendah</text><rect class="q" x="72" y="255" width="387" height="241" rx="14"/><text class="tt" x="106" y="301" text-anchor="start" dominant-baseline="central">Pengisi</text><text class="td" x="106" y="337" text-anchor="start" dominant-baseline="central">dampak rendah, usaha rendah</text><rect class="q" x="473" y="255" width="387" height="241" rx="14"/><text class="tt" x="507" y="301" text-anchor="start" dominant-baseline="central">Hindari</text><text class="td" x="507" y="337" text-anchor="start" dominant-baseline="central">dampak rendah, usaha tinggi</text><line class="ln" x1="34" y1="496" x2="34" y2="12"/><path class="ah" d="M34 0L44 18L24 18Z"/><text class="ax" x="12" y="248" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 12 248)">Dampak</text><line class="ln" x1="72" y1="518" x2="848" y2="518"/><path class="ah" d="M860 518L842 528L842 508Z"/><text class="ax" x="466" y="546" text-anchor="middle" dominant-baseline="central">Usaha</text></svg></div></div>
+<div class="ph ph-left" data-ph="left"><div class="bul reveal d2"><svg class="dg dg-matrix" data-diagram="matrix" viewBox="0 0 820 560" style="width:820px;height:560px" role="img" aria-label="Diagram matrix: Taruhan besar — dampak tinggi, usaha tinggi; Menang cepat — dampak tinggi, usaha rendah; Pengisi — dampak rendah, usaha rendah; Hindari — dampak rendah, usaha tinggi" xmlns="http://www.w3.org/2000/svg"><rect class="q" x="72" y="0" width="367" height="241" rx="14"/><text class="tt" x="106" y="46" text-anchor="start" dominant-baseline="central">Taruhan besar</text><text class="td" x="106" y="82" text-anchor="start" dominant-baseline="central">dampak tinggi, usaha tinggi</text><rect class="k" x="453" y="0" width="367" height="241" rx="14"/><text class="tt on" x="487" y="46" text-anchor="start" dominant-baseline="central">Menang cepat</text><text class="td on" x="487" y="82" text-anchor="start" dominant-baseline="central">dampak tinggi, usaha rendah</text><rect class="q" x="72" y="255" width="367" height="241" rx="14"/><text class="tt" x="106" y="301" text-anchor="start" dominant-baseline="central">Pengisi</text><text class="td" x="106" y="337" text-anchor="start" dominant-baseline="central">dampak rendah, usaha</text><text class="td" x="106" y="365" text-anchor="start" dominant-baseline="central">rendah</text><rect class="q" x="453" y="255" width="367" height="241" rx="14"/><text class="tt" x="487" y="301" text-anchor="start" dominant-baseline="central">Hindari</text><text class="td" x="487" y="337" text-anchor="start" dominant-baseline="central">dampak rendah, usaha tinggi</text><line class="ln" x1="34" y1="496" x2="34" y2="12"/><path class="ah" d="M34 0L44 18L24 18Z"/><text class="ax" x="12" y="248" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 12 248)">Dampak</text><line class="ln" x1="72" y1="518" x2="808" y2="518"/><path class="ah" d="M820 518L802 528L802 508Z"/><text class="ax" x="446" y="546" text-anchor="middle" dominant-baseline="central">Usaha</text></svg></div></div>
 <div class="ph ph-right" data-ph="right"><div class="bul reveal d3"><ul class="checklist">
-<li>Langkah pertama yang paling mendesak</li>
-<li>Langkah kedua, bisa jalan paralel</li>
-<li>Langkah ketiga, menunggu hasil sebelumnya</li>
-<li>Langkah keempat sebagai penutup</li>
+<li><b>Langkah pertama</b> — paling mendesak, mulai minggu ini</li>
+<li><b>Langkah kedua</b> — bisa jalan paralel dengan pertama</li>
+<li><b>Langkah ketiga</b> — menunggu hasil langkah pertama</li>
+<li><b>Langkah keempat</b> — penutup, setelah dua langkah pertama selesai</li>
+<li><b>Langkah kelima</b> — evaluasi dampak, catat untuk kuartal depan</li>
+<li><b>Langkah keenam</b> — laporkan ke pimpinan di rapat akhir bulan</li>
 </ul></div></div>
 </div>
 
 <div class="foot"><span>Contoh Deck | 18 SEP 2026</span><span>9 / 12</span></div>
 </section>
+
 
 <!-- 10-timeline.html -->
 <section aria-roledescription="slide" aria-label="Slide 10 dari 12" class="slide" data-layout="title-content">
@@ -797,10 +809,14 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <div class="ph ph-kicker" data-ph="kicker"><p class="kicker reveal">TAHAPAN</p></div>
 <div class="ph ph-title" data-ph="title"><h1 class="title reveal d1">Urutan pelaksanaan</h1></div>
 <div class="ph ph-body" data-ph="body"><div class="bul reveal d2"><div class="timeline">
-<div class="step"><div class="dot"></div><h3>Tahap satu</h3><p class="small">Keterangan singkat tahap ini</p></div>
-<div class="step"><div class="dot"></div><h3>Tahap dua</h3><p class="small">Keterangan singkat tahap ini</p></div>
-<div class="step is-key"><div class="dot"></div><h3>Tahap tiga</h3><p class="small">Tahap yang sedang berjalan</p></div>
-<div class="step"><div class="dot"></div><h3>Tahap empat</h3><p class="small">Keterangan singkat tahap ini</p></div>
+<div class="step"><div class="dot"></div><h3>Tahap satu</h3><p class="small">Persiapan dan pendataan awal selesai bulan lalu.</p></div>
+<div class="step"><div class="dot"></div><h3>Tahap dua</h3><p class="small">Uji coba di dua lokasi selesai, hasil dievaluasi.</p></div>
+<div class="step is-key"><div class="dot"></div><h3>Tahap tiga</h3><p class="small">Sedang berjalan di semua lokasi sejak awal bulan.</p></div>
+<div class="step"><div class="dot"></div><h3>Tahap empat</h3><p class="small">Peluncuran penuh setelah tahap tiga dinyatakan selesai.</p></div>
+</div>
+<div class="rows">
+<div><span class="idx">01</span><h3>Hasil tahap satu–dua</h3><p class="small">Daftar lokasi lengkap; uji coba perlu satu sesi latihan lagi.</p></div>
+<div><span class="idx">04</span><h3>Target tahap empat</h3><p class="small">Peluncuran penuh sebelum akhir kuartal ini.</p></div>
 </div></div></div>
 <div class="ph ph-takeaway" data-ph="takeaway"><div class="takeaway reveal d3"><b>Kesimpulan:</b> tahap tiga menentukan kapan proyek selesai.</div></div>
 </div>
@@ -808,17 +824,18 @@ html.clean .deck-controls,html.clean .progress,html.clean .deck-theme-switcher{d
 <div class="foot"><span>Contoh Deck | 18 SEP 2026</span><span>10 / 12</span></div>
 </section>
 
+
 <!-- 11-quote.html -->
-<section aria-roledescription="slide" aria-label="Slide 11 dari 12" class="slide" data-layout="title-content">
-<div class="pad lay lay-title-content">
+<section aria-roledescription="slide" aria-label="Slide 11 dari 12" class="slide" data-layout="section">
+<div class="pad lay lay-section">
 <div class="ph ph-kicker" data-ph="kicker"><p class="kicker reveal">KATA PENGGUNA</p></div>
-<div class="ph ph-body" data-ph="body"><div class="bul reveal d2"><p class="quote">"Satu kalimat dari pengguna yang merangkum kenapa pekerjaan ini penting."</p>
-<div class="rule"></div>
-<p class="small">Nama Pengguna, Jabatan</p></div></div>
+<div class="ph ph-title" data-ph="title"><h1 class="title reveal d1">"Satu kalimat dari pengguna yang merangkum kenapa pekerjaan ini penting."</h1><div class="rule reveal d2"></div></div>
+<div class="ph ph-subtitle" data-ph="subtitle"><div class="bul reveal d3">Nama Pengguna, Jabatan</div></div>
 </div>
 
 <div class="foot"><span>Contoh Deck | 18 SEP 2026</span><span>11 / 12</span></div>
 </section>
+
 
 <!-- 12-closing.html -->
 <section aria-roledescription="slide" aria-label="Slide 12 dari 12" class="slide" data-layout="title">
