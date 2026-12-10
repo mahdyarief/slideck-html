@@ -55,7 +55,7 @@ html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#0b1116}
 .ph-left{grid-area:left}.ph-right{grid-area:right}.ph-left-head{grid-area:lhead}.ph-right-head{grid-area:rhead}
 .ph-caption{grid-area:caption}.ph-picture{grid-area:picture}.ph-takeaway{grid-area:takeaway;padding-top:28px}
 /* ==== TAKEAWAY: pita kesimpulan di bawah isi (<ph name="takeaway">, atau <div class="takeaway"> di mana saja) ==== */
-.takeaway{font-size:24px;line-height:1.4;color:var(--ink);background:var(--mint);border-left:6px solid var(--teal);border-radius:6px;padding:18px 28px}
+.takeaway{font-size:24px;line-height:1.4;color:var(--ink);background:var(--mint);border-left:6px solid var(--teal);border-radius:6px;padding:18px 28px;margin-top:24px}
 .takeaway>b:first-child,.takeaway>strong:first-child{color:var(--teal-d)}
 .slide.dark .takeaway,.on-dark .takeaway{color:var(--on-navy);background:color-mix(in srgb,var(--on-navy) 10%,transparent)}
 .slide.dark .takeaway>b:first-child,.on-dark .takeaway>b:first-child{color:var(--teal)}
@@ -296,7 +296,7 @@ pre.mermaid{font-family:ui-monospace,Consolas,monospace;font-size:20px;color:var
 .slide.dark .hero .stat-big,.slide[style*="var(--navy)"] .hero .stat-big,.on-dark .hero .stat-big{color:var(--teal)}
 
 /* ==== CALLOUT: catatan / peringatan dengan ikon; .boxed = kotak berlabel di garis tepi ==== */
-.callout{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:26px;align-items:center;padding:22px 30px;border-radius:12px;border-left:6px solid var(--teal);background:var(--mint);color:var(--ink);font-size:24px;line-height:1.45}
+.callout{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:26px;align-items:center;padding:22px 30px;margin-top:24px;border-radius:12px;border-left:6px solid var(--teal);background:var(--mint);color:var(--ink);font-size:24px;line-height:1.45}
 .callout:not(:has(>.ico-badge,>.ico)){display:block}
 .callout>.ico-badge,.callout>.ico{grid-row:1 / span 6}
 .callout>:not(.ico-badge,.ico){grid-column:2;margin:0}
@@ -363,8 +363,19 @@ pre.mermaid{font-family:ui-monospace,Consolas,monospace;font-size:20px;color:var
 .logos>*{display:flex;align-items:center;justify-content:center;height:150px;padding:26px 30px;border:1px solid var(--line);border-radius:14px;background:var(--surface);font-family:var(--font-d);font-size:30px;font-weight:800;line-height:1.15;color:var(--mut);text-align:center;min-width:0}
 .logos img{display:block;max-width:100%;max-height:100%;object-fit:contain}
 .slide.dark .logos>*,.on-dark .logos>*{background:color-mix(in srgb,var(--on-navy) 8%,transparent);border-color:color-mix(in srgb,var(--on-navy) 20%,transparent);color:var(--on-navy-mut)}
-/* ==== JARAK BLOK: blok yang ditumpuk di placeholder (diagram, tabel, callout, kartu) diberi jarak; teks (p, ul, ol, judul), label .tag, tombol swap/tabs, dan blok yang sudah memberi margin-bottom sendiri tidak ikut ==== */
+/* ==== JARAK BLOK antar-komponen: dua blok komponen yang berurutan tidak boleh menempel.
+   Notice/highlight (.callout/.takeaway) membawa margin-top sendiri (24px, seperti .boxed 22px) agar tetap berjarak
+   di luar placeholder dan di slide legacy. Di dalam placeholder, pasangan blok berikutnya diberi margin-top 18px:
+   teks (p/ul/ol/judul) ↔ komponen, komponen ↔ teks, dan komponen ↔ komponen. Semua lewat :where() (spesifisitas 0)
+   supaya margin khas design (tabel, .timeline, .map, .checklist, dark-academia/lesson .card) tetap menang.
+   Pengecualian yang memang rapat: .tag (label kartu), kontrol swap/tabs, .source (label tabel/chart), .boxed (margin sendiri),
+   .card di dalam .rows/.bands (dijarakkan gap induknya), dan anak yang menulis margin-bottom sendiri. ==== */
 .ph>.bul>:not(p,ul,ol,h2,h3,h4,.tag,.swap-ctl,.tab-list,[style*="margin-bottom"])+:not(p,ul,ol,h2,h3,h4,.source,.boxed){margin-top:24px}
+:where(.ph>.bul>*+*,.ph>*+*){margin-top:18px}
+/* pasangan yang melibatkan komponen penuh (bukan teks) lebih lega: 26px */
+:where(.ph>.bul>*+*:is(.callout,.takeaway,.boxed,.rows,.bands,.hero,.with-aside,.chips,.grid2,.grid3,.grid4,.tiers,.people,.logos,.map,.timeline,.checklist,.gallery,.btns,.card,table.t,.chart,.dg,.flow,.mermaid,.shapes,pre.code,.cmd,.hotspots,.swap,.tabs,.peek,.quote,.stat-big),.ph>.bul>:is(.callout,.takeaway,.boxed,.rows,.bands,.hero,.with-aside,.chips,.grid2,.grid3,.grid4,.tiers,.people,.logos,.map,.timeline,.checklist,.gallery,.btns,.card,table.t,.chart,.dg,.flow,.mermaid,.shapes,pre.code,.cmd,.hotspots,.swap,.tabs,.peek,.quote,.stat-big)+*){margin-top:26px}
+/* notice/highlight sebagai anak pertama tidak butuh jarak ekstra (placeholder sudah memberi padding-top); takeaway di pita kesimpulan dijarakkan oleh padding .ph-takeaway */
+.ph>.bul>.callout:first-child,.ph>.bul>.takeaway:first-child,.ph-takeaway>.takeaway{margin-top:0}
 /* ==== FILL: blok mengisi sisa tinggi placeholder; kartu / baris merentang sama tinggi, isinya di tengah (slide-craft §2.4) ==== */
 .ph>.bul:has(>.fill){flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
 .ph>.bul:has(>.fill)>*{flex:0 0 auto}
